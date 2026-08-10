@@ -12,8 +12,6 @@ Given a movie review, the goal is to classify its sentiment as **positive** or *
 - **Size:** 50,000 reviews, balanced between positive and negative labels
 - **Format:** CSV with two columns — `review` (raw text) and `sentiment` (positive/negative)
 
-> The dataset is not included in this repo due to size. Download `IMDB_Dataset.csv` and place it in the project root before running the notebook.
-
 ## Pipeline
 
 1. **Text cleaning** — strip HTML tags, remove punctuation/numbers, lowercase, remove stopwords, apply Porter stemming
